@@ -868,6 +868,26 @@
     "qojGPANLacU"
    ],
    "insights": null
+  },
+  {
+   "media_id": "18107534183433110",
+   "ts": "2027-01-02T19:57:22.236237+00:00",
+   "location": "Antalya coast",
+   "place": "Antalya",
+   "style": "claim",
+   "hook": "Dramatic sea cliffs crown the ultimate Mediterranean escape.",
+   "opening": "cobblestone alleys wind",
+   "cta": "Where should we go next? Tell me below 👇",
+   "layout": "inline",
+   "photo_ids": [
+    "DSNP9WJYqCA",
+    "-HxOHIb-Ghk",
+    "NyyNGN4h3DE",
+    "d6Hnci_UDUc",
+    "-3w-FOQX4u0",
+    "yqK4WuHNUio"
+   ],
+   "insights": null
   }
  ]
 }
